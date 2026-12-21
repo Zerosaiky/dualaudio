@@ -1,0 +1,17 @@
+out/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.bak
+*.zip
+selection.txt
+selection.txt.tmp
+status.txt
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
